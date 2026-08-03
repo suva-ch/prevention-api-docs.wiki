@@ -1,9 +1,9 @@
 # Client Secrets
 The client_secret required for API access is specific to the Suva customer and must be created individually on mySuva.
 # Token Endpoint-URLs
-Production [https://api.suva.ch/kundenportal/token](https://api.suva.ch/kundenportal/token)
+Production: [https://api.suva.ch/kundenportal/token](https://api.suva.ch/kundenportal/token)
 
-Staging [https://apitest.suva.ch/kundenportal/token](https://apitest.suva.ch/kundenportal/token)
+Staging: [https://apitest.suva.ch/kundenportal/token](https://apitest.suva.ch/kundenportal/token)
 # Classical Access Token Retrieval
 To obtain an access token using client credentials, send a HTTP `POST` request to the token endpoint:
 ## Request
@@ -55,6 +55,10 @@ with
 | aud | JWT audience - see below |
 | iat | current epoch seconds |
 | exp | current epoch seconds + 300 (lifetime) |
+
+aud for production: [https://www.suva.ch/auth/realms/kundenportal](https://www.suva.ch/auth/realms/kundenportal)
+
+aud for staging: [https://intg.suva.ch/auth/realms/kundenportal](https://intg.suva.ch/auth/realms/kundenportal)
 
 The JWT is signed with the client secret using HS512
 ## Response
