@@ -2,7 +2,7 @@
 
 ### Purpose and Context
 
-This document describes the API defined in `sicherheitspass-api.yaml`.
+This document describes the API defined in [OpenAPI contract](https://github.com/suva-ch/prevention-api/blob/main/sicherheitspass-api.yaml).
 
 The API is intended for companies that do *not* primarily manage their employees through the mySuva customer portal, but through their own ERP/CRM. The goal is structured data exchange with the Digital Safety Pass.
 
@@ -134,7 +134,7 @@ Error payload is returned as an `Error` object containing:
 
 ### References
 
-- API contract: `sicherheitspass-api.yaml`
-- Public domain information (mySuva):  
-  `https://www.suva.ch/de-ch/ueber-uns/services/kundenportal-mysuva/online-services-praevention/sicherheitspaesse`
+- [OpenAPI contract](https://github.com/suva-ch/prevention-api/blob/main/sicherheitspass-api.yaml)
+- [Swagger UI](https://suva-ch.github.io/prevention-api-docs/ui/sicherheitspass-api.html)
+- [Public domain information (mySuva)](https://www.suva.ch/de-ch/ueber-uns/services/kundenportal-mysuva/online-services-praevention/sicherheitspaesse)
 
