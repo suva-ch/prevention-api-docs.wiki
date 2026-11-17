@@ -4,7 +4,7 @@
 
 This document describes the API defined in [OpenAPI contract](https://github.com/suva-ch/prevention-api/blob/main/sicherheitspass-api.yaml).
 
-The API is intended for companies that do *not* primarily manage their employees through the mySuva customer portal, but through their own ERP/CRM. The goal is structured data exchange with the Digital Safety Pass.
+The API is intended for companies that do *not* primarily manage their employees through the mySuva customer portal, but through their own ERP/CRM. The goal is structured data exchange with the Digital Safety Pass (DSP).
 
 ### What Is the Digital Safety Pass?
 
@@ -13,14 +13,15 @@ The Digital Safety Pass is an online service that allows companies to manage and
 Based on publicly available mySuva information:
 
 - The service supports instruction, documentation, and training of employees.
-- Companies get an overview of existing, missing, or expired certifications.
-- Employees must grant companies read access to their Safety Pass.
+- Employees must grant companies read access to their DSP.
+- Companies gain an overview of valid, missing, and expired certifications.
+- Companies can upload ID cards and certificates to their employee’s DSP and delete the documents they have uploaded.
 - Instructions can be assigned and tracked on-site or online.
 
 ### Target Audience of This API
 
-- Companies with existing ERP/CRM systems that want to maintain DSP data in an integrated way.
-- Integration teams synchronizing approvals, instructions, ID cards, and safety passes.
+- Companies looking to integrate DSP data directly into their existing ERP/CRM systems.
+- Integration teams synchronizing approvals, instructions, ID cards, and DSP.
 - Systems requiring documented processes for training records, certifications, and compliance.
 
 ### Technical Key Facts
