@@ -76,7 +76,7 @@ Based on publicly available mySuva information:
 - `GET /v1/partner/{partnerNr}/sicherheitspaesse/{sicherheitspassId}/ausweise`  
   Lists ID cards of a safety pass.
 - `POST /v1/partner/{partnerNr}/sicherheitspaesse/{sicherheitspassId}/ausweise`  
-  Creates an ID card (optionally with documents via multipart upload).
+  Creates an ID card (with documents via multipart upload).
 - `GET /v1/partner/{partnerNr}/sicherheitspaesse/{sicherheitspassId}/ausweise/{id}`  
   Returns an ID card.
 - `DELETE /v1/partner/{partnerNr}/sicherheitspaesse/{sicherheitspassId}/ausweise/{id}`  
